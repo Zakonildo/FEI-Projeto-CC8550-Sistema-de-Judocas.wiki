@@ -16,7 +16,7 @@ Rubens de A. R. Mendes | 22.218.009-3
 
 ### Sumário
 
-* [Especificação de requisitos]()
+* [Especificação de requisitos](https://github.com/Zakonildo/Projeto-CC8550-Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos)
 * [Casos de uso]()
 * [Domínio]()
 
