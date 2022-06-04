@@ -144,4 +144,18 @@ Durante as entrevistas foram encontrados os seguites Stakeholders:
 
 Esta seção lista todos os requisitos detalhados para FPIJ-App
 
+| Cód. do Requisito | Descrição |
+| ----------------- | --------- |
+| E1-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Alunos. |
+| E2-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Professores. |
+| E3-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Entidades. |
+
+
+## 5. REQUISITOS NÃO-FUNCIONAIS
+
+Este Sistema não demanda grande capacidade de processamento
+
+| Cód. do Requisito | Descrição |
+| ----------------- | --------- |
+| E1-101 | jklç. |
 
