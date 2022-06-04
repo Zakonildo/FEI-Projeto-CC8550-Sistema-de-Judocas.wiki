@@ -16,7 +16,7 @@ Rubens de A. R. Mendes | 22.218.009-3
 
 ### Sumário
 
-* [Especificações de requisitos]()
+* [Especificação de requisitos]()
 * [Casos de uso]()
 * [Domínio]()
 
