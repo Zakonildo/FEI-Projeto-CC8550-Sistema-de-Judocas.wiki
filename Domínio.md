@@ -1,4 +1,4 @@
-# 1. DIAGRAM DE DOMÍNIO
+## 1. DIAGRAM DE DOMÍNIO
 
 Abaixo é possível verificar o diagrama de domínio do sistema.
 
