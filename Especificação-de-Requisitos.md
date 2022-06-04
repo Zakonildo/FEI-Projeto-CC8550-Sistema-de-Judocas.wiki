@@ -97,6 +97,8 @@ Durante as entrevistas foram encontrados os seguites Stakeholders:
 
 ### 4.3 Casos de Uso 
 
+<p align="justify">Para melhor detalhamento sobre cada caso de uso como fluxo de eventos e fluxo alternativo, consulte a página de <a href="">Casos de Uso</a>.</p>
+
 | Nome do Caso de Uso | Propriedades | N°  | Descrição |
 | ------------------- | ------------ | --- | --------- |
 | Adicionar Aluno | E | 1 | Este caso de uso permite ao Secretário adicionar um novo aluno no sistema. |
