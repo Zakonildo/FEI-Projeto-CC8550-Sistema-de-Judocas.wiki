@@ -8,7 +8,7 @@ Abaixo é possível conferir o diagrama de caso de uso do sistema.
 
 ## 2.FORMULÁRIO DE CASOS DE USO
 
-|Caso de Uso|<h2>**E1 - Adicionar Aluno**</h2>|
+|Caso de Uso|E1 - Adicionar Aluno|
 | :- | :- |
 |Descrição|Registra dados do aluno no sistema|
 |<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p><p>Secundário:Aluno, Professor</p>|
@@ -21,10 +21,13 @@ Abaixo é possível conferir o diagrama de caso de uso do sistema.
 |Pós-condições|1. O Sistema emitir carteira de filiado|
 |Requisitos não-funcionais relacionados|<p>E1-1. Usabilidade</p><p>E1-2. Confiabilidade</p>|
 
+<br>
 
+---
 
+<br>
 
-|Caso de Uso|<h2>**E2 - Buscar Aluno**</h2>|
+|Caso de Uso|E2 - Buscar Aluno|
 | :- | :- |
 |Descrição|Pesquisa por alunos cadastrados no sistema|
 |Ator(es)|Primário: Secretário|
@@ -37,9 +40,13 @@ Abaixo é possível conferir o diagrama de caso de uso do sistema.
 |Pós-condições||
 |Requisitos não-funcionais relacionados|<p>E1-1. Performance</p><p></p>|
 
+<br>
 
+---
 
-|Caso de Uso|<h2>**E3 – Atualizar Aluno**</h2>|
+<br>
+
+|Caso de Uso|E3 – Atualizar Aluno|
 | :- | :- |
 |Descrição|Atualiza os dados pessoais de um aluno previamente cadastrado no sistema.|
 |<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p><p>Secundário:Aluno, Professor</p>|
@@ -52,8 +59,13 @@ Abaixo é possível conferir o diagrama de caso de uso do sistema.
 |Pós-condições||
 |Requisitos não-funcionais relacionados|<p>E1-1. Usabilidade</p><p>E1-2. Confiabilidade</p>|
 
+<br>
 
-|Caso de Uso|<h2>**E4 - Adicionar Professor**</h2>|
+---
+
+<br>
+
+|Caso de Uso|E4 - Adicionar Professor|
 | :- | :- |
 |Descrição|Registra um professor no sistema|
 |<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p><p>Secundário: Professor</p>|
@@ -66,9 +78,13 @@ Abaixo é possível conferir o diagrama de caso de uso do sistema.
 |Pós-condições||
 |Requisitos não-funcionais relacionados|<p>E1-1. Usabilidade</p><p>E1-2. Confiabilidade</p>|
 
+<br>
 
+---
 
-|Caso de Uso|<h2>**E5 - Buscar Professor**</h2>|
+<br>
+
+|Caso de Uso|E5 - Buscar Professor|
 | :- | :- |
 |Descrição|Pesquisa por professores cadastrados no sistema|
 |Ator(es)|Primário: Secretário|
@@ -81,9 +97,13 @@ Abaixo é possível conferir o diagrama de caso de uso do sistema.
 |Pós-condições||
 |Requisitos não-funcionais relacionados|<p>E1-1. Performance</p><p></p>|
 
+<br>
 
+---
 
-|Caso de Uso|<h2>**E6 – Atualizar Professor**</h2>|
+<br>
+
+|Caso de Uso|E6 – Atualizar Professor|
 | :- | :- |
 |Descrição|Atualiza os dados pessoais de um professor previamente cadastrado no sistema.|
 |<p>Ator(es)</p><p></p>|<p>Primário: Secretário</p><p>Secundário: Professor</p>|
@@ -96,9 +116,13 @@ Abaixo é possível conferir o diagrama de caso de uso do sistema.
 |Pós-condições||
 |Requisitos não-funcionais relacionados|<p>E1-1. Usabilidade</p><p>E1-2. Confiabilidade</p>|
 
+<br>
 
+---
 
-|Caso de Uso|<h2>**E7 - Adicionar Entidade**</h2>|
+<br>
+
+|Caso de Uso|E7 - Adicionar Entidade|
 | :- | :- |
 |Descrição|Registra uma Entidade no sistema|
 |Ator(es)|Primário: Secretário|
@@ -111,9 +135,13 @@ Abaixo é possível conferir o diagrama de caso de uso do sistema.
 |Pós-condições||
 |Requisitos não-funcionais relacionados|<p>E1-1. Usabilidade</p><p>E1-2. Confiabilidade</p>|
 
+<br>
 
+---
 
-|Caso de Uso|<h2>**E8 - Buscar Entidade**</h2>|
+<br>
+
+|Caso de Uso|E8 - Buscar Entidade|
 | :- | :- |
 |Descrição|Pesquisa por entidades cadastradas no sistema|
 |Ator(es)|Primário: Secretário|
@@ -126,9 +154,13 @@ Abaixo é possível conferir o diagrama de caso de uso do sistema.
 |Pós-condições||
 |Requisitos não-funcionais relacionados|<p>E1-1. Performance</p><p></p>|
 
+<br>
 
+---
 
-|Caso de Uso|<h2>**E9 – Atualizar Entidade**</h2>|
+<br>
+
+|Caso de Uso|E9 – Atualizar Entidade|
 | :- | :- |
 |Descrição|Atualiza os dados de uma Entidade previamente cadastrada no sistema.|
 |Ator(es)|Primário: Secretário|
