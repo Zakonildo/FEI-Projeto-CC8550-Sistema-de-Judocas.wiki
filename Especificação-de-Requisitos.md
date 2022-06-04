@@ -106,7 +106,7 @@ Durante as entrevistas foram encontrados os seguites Stakeholders:
 | Adicionar Professor| E | 5 | Este caso de uso permite ao Secretário adicionar um novo professor no sistema. |
 | Atualizar Professor | E | 6 | Este caso de uso permite ao Secretário atualizar os dados de um professor. |
 | Apagar Professor| E | 7 | Este caso de uso permite ao Secretário apagar do sistema o registro de um professor. |
-| Buscar Aluno | E | 8 | Este caso de uso permite ao Secretário buscar dados de professor a partir de seu número de registro. |
+| Buscar Professor | E | 8 | Este caso de uso permite ao Secretário buscar dados de professor a partir de seu número de registro. |
 | Adicionar Entidade | E | 9 | Este caso de uso permite ao Secretário adicionar uma nova entidade no sistema. |
 | Atualizar Entidade | E | 10 | Este caso de uso permite ao Secretário atualizar os dados de uma entidade. |
 | Apagar Entidade | E | 11 | Este caso de uso permite ao Secretário apagar do sistema o registro de uma entidade. |
@@ -114,3 +114,34 @@ Durante as entrevistas foram encontrados os seguites Stakeholders:
 | Emitir Relatórios | H | 13 | Permite emitir relatórios referentes a Alunos, Professores e Entidades. |
 | Emitir de Carteira de Filiado | H | 14 | Permite emissão de primeira ou segunda via da carteira de filiado(Professor ou Aluno). |
 | Relatório de aniversariantes do mês | H | 15 | Permite a emissão de relatório do filiados que aniversariam no mês corrente. |
+
+### 4.4 Aplicações
+
+<table>
+<thead>
+  <tr>
+    <th rowspan="2">Nome da Aplicação</th>
+    <th>Descrição</th>
+  </tr>
+  <tr>
+    <th>Casos de Uso</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="2">FFIJ-App</td>
+    <td>Aplicação desktop para gerenciar as transações de inserção, edição, busca e deleção de Filiados e Entidades.</td>
+  </tr>
+  <tr>
+    <td>Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15.</td>
+  </tr>
+</tbody>
+</table>
+
+### 4.5 Requisitos detalhados de Casos de Uso
+
+#### 4.5.1 FPIJ-App – Requisitos
+
+Esta seção lista todos os requisitos detalhados para FPIJ-App
+
+
