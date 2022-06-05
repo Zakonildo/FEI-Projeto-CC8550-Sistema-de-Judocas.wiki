@@ -4,7 +4,7 @@
 
 Abaixo é possível conferir o diagrama de caso de uso do sistema.
 
-<img src="https://raw.githubusercontent.com/Zakonildo/Projeto-CC8550-Sistema-de-Judocas/master/documentos/Diagrama%20de%20Casos%20de%20Uso.PNG">
+<img src="https://raw.githubusercontent.com/Zakonildo/Projeto-CC8550-Sistema-de-Judocas/master/Documentos/Diagramas/Diagrama%20de%20Casos%20de%20Uso.PNG">
 
 ## 2.FORMULÁRIO DE CASOS DE USO
 
