@@ -4,20 +4,310 @@
 
 ## 2. Testes de Casos de Uso
 
-### 2.1 E1 - Adicionar Aluno
+### 2.1. E1 - Adicionar Aluno
 
-### 2.2 E2 - Atualizar Aluno
+#### 2.1.1. Tabela de Cenários
 
-### 2.3 E4 - Buscar Aluno
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
 
-### 2.4 E5 - Adicionar Professor
+#### 2.1.2. Tabela de Decisão
 
-### 2.5 E6 - Atualizar Professor
+<br>
 
-### 2.6 E8 - Buscar Professor
+---
 
-### 2.7 E9 - Adicionar Entidade
+<br>
 
-### 2.8 E10 - Atualizar Entidade
+### 2.2. E2 - Atualizar Aluno
 
-### 2.9 E12 - Buscar Entidade
+#### 2.2.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 04</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.2.2. Tabela de Decisão
+
+<br>
+
+---
+
+<br>
+
+### 2.3. E4 - Buscar Aluno
+
+#### 2.3.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.3.2. Tabela de Decisão
+
+<br>
+
+---
+
+<br>
+
+### 2.4. E5 - Adicionar Professor
+
+#### 2.4.1. Tabela de Cenários
+
+#### 2.4.2. Tabela de Decisão
+
+<br>
+---
+<br>
+
+### 2.5. E6 - Atualizar Professor
+
+#### 2.5.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 04</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.5.2. Tabela de Decisão
+
+<br>
+
+---
+
+<br>
+
+### 2.6. E8 - Buscar Professor
+
+#### 2.6.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.6.2. Tabela de Decisão
+
+<br>
+
+---
+
+<br>
+
+### 2.7. E9 - Adicionar Entidade
+
+#### 2.7.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 5.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 5.b</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.7.2. Tabela de Decisão
+
+<br>
+
+---
+
+<br>
+
+### 2.8. E10 - Atualizar Entidade
+
+#### 2.8.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 4.a</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.8.2. Tabela de Decisão
+
+<br>
+
+---
+
+<br>
+
+### 2.9. E12 - Buscar Entidade
+
+#### 2.9.1. Tabela de Cenários
+
+<table>
+<thead>
+  <tr>
+    <th>Cenários</th>
+    <th colspan="2">Sequência de Fluxos</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Cenário 01</td>
+    <td>Fluxo principal</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Cenário 02</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 3.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 03</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.a</td>
+  </tr>
+  <tr>
+    <td>Cenário 04</td>
+    <td>Fluxo principal</td>
+    <td>Fluxo alternativo 6.b</td>
+  </tr>
+</tbody>
+</table>
+
+#### 2.9.2. Tabela de Decisão
