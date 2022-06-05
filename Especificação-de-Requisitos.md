@@ -99,6 +99,9 @@ Durante as entrevistas foram encontrados os seguites Stakeholders:
 
 <p align="justify">Para melhor detalhamento sobre cada caso de uso como fluxo de eventos e fluxo alternativo, consulte a página de <a href="https://github.com/Zakonildo/Projeto-CC8550-Sistema-de-Judocas/wiki/Casos-de-Uso">Casos de Uso</a>.</p>
 
+* E = Essêncial
+* H = Opcional (Se houver tempo)
+
 | Nome do Caso de Uso | Propriedades | N°  | Descrição |
 | ------------------- | ------------ | --- | --------- |
 | Adicionar Aluno | E | 1 | Este caso de uso permite ao Secretário adicionar um novo aluno no sistema. |
@@ -151,13 +154,16 @@ Esta seção lista todos os requisitos detalhados para FPIJ-App
 | E1-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Alunos. |
 | E2-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Professores. |
 | E3-1 | O Sistema deve permitir ao Secretário inserir, buscar, editar e deletar Entidades. |
+| H1-1 | O Sistema deve permitir ao Secretário emitir Relatórios. |
+| H2-1 | O Sistema deve permitir ao Secretário emitir Carteira de Filiado. |
+| H3-1 | O Sistema deve permitir ao Secretário emitir Relatório de Aniversarientes do Mês. |
 
 
 ## 5. REQUISITOS NÃO-FUNCIONAIS
 
-Este Sistema não demanda grande capacidade de processamento
+Este Sistema não pode demandar grande capacidade de processamento.
 
 | Cód. do Requisito | Descrição |
 | ----------------- | --------- |
-| E1-101 | jklç. |
+| E1-101 | O Sistema deve ser eficiente, não demandando grande capacidade de processamento. |
 
