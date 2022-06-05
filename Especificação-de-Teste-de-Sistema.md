@@ -2,4 +2,4 @@
 
 <p align="justify">Nesta página serão especificados os testes que serão realizados no sistema.</p>
 
-## 2. Teste de Casos de Uso
+## 2. Testes de Casos de Uso
