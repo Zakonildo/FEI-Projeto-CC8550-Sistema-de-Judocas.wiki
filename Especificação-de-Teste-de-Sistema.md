@@ -181,7 +181,7 @@
 
 ##### 2.2.3.1. Cenário 01
 
-1. Assegurar que o aluno não esteja cadastrado.
+1. Assegurar que o aluno esteja cadastrado.
 2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados do aluno válidos e N° de registro informado:
     * Verificar se o campo de N° de registro está vazio
@@ -194,7 +194,7 @@
 
 ##### 2.2.3.2. Cenário 02
 
-1. Assegurar que o aluno não esteja cadastrado.
+1. Assegurar que o aluno esteja cadastrado.
 2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
 3. Executar o teste com dados do aluno válidos e N° de registro não informado:
     * Verificar se o campo de N° de registro está vazio
@@ -208,7 +208,7 @@
 
 ##### 2.2.3.3. Cenário 03
 
-1. Assegurar que o aluno não esteja cadastrado.
+1. Assegurar que o aluno esteja cadastrado.
 2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
 3.a Executar o teste com dados do aluno inválidos e N° de registro informado:
     * Verificar se o campo de N° de registro está vazio
@@ -227,16 +227,18 @@
     * Clicar em "Atualizar Dados"
 4. Verificar se foi retornado um erro solicitando dados válidos.
 
-1. Assegurar que o aluno não esteja cadastrado.
+##### 2.2.3.4. Cenário 04
+
+1. Assegurar que o aluno esteja cadastrado.
 2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
-3.a Executar o teste com dados do aluno inválidos e N° de registro informado:
+3.a Executar o teste com dados obrigatórios do aluno incompletos e N° de registro informado:
     * Verificar se o campo de N° de registro está vazio
     * Inserir o N° de registro
     * Clicar no botão de "Buscar"
     * Verificar se o aluno procurado está correto
     * Atualizar o aluno com os novos dados do aluno
     * Clicar em "Atualizar Dados"
-3.b Executar o teste com dados do aluno inválidos e N° de registro não informado:
+3.b Executar o teste com dados obrigatórios do aluno incompletos e N° de registro não informado:
     * Verificar se o campo de N° de registro está vazio
     * Informar os dados conhecidos do aluno
     * Clicar no botão de "Buscar"
@@ -244,7 +246,7 @@
     * Clicar no aluno procurado
     * Atualizar o aluno com os novos dados do aluno
     * Clicar em "Atualizar Dados"
-4. Verificar se foi retornado um erro solicitando dados válidos.
+4. Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios.
 
 <br>
 
@@ -397,7 +399,76 @@
 </tbody>
 </table>
 
+#### 2.5.3. Roteiro de Teste
 
+##### 2.5.3.1. Cenário 01
+
+1. Assegurar que o professor esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados do professor válidos e N° de registro informado:
+    * Verificar se o campo de N° de registro está vazio
+    * Inserir o N° de registro
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está correto
+    * Atualizar o professor com os novos dados do professor
+    * Clicar em "Atualizar Dados"
+4. Verificar se foi confirmado a atualização dos dados do Professor.
+
+##### 2.5.3.2. Cenário 02
+
+1. Assegurar que o professor esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados do professor válidos e N° de registro não informado:
+    * Verificar se o campo de N° de registro está vazio
+    * Informar os dados conhecidos do professor
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está na lista
+    * Clicar no professor procurado
+    * Atualizar o professor com os novos dados do professor
+    * Clicar em "Atualizar Dados"
+4. Verificar se foi confirmado a atualização dos dados do Professor.
+
+##### 2.5.3.3. Cenário 03
+
+1. Assegurar que o professor esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3.a Executar o teste com dados do professor inválidos e N° de registro informado:
+    * Verificar se o campo de N° de registro está vazio
+    * Inserir o N° de registro
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está correto
+    * Atualizar o professor com os novos dados do professor
+    * Clicar em "Atualizar Dados"
+3.b Executar o teste com dados do professor inválidos e N° de registro não informado:
+    * Verificar se o campo de N° de registro está vazio
+    * Informar os dados conhecidos do professor
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está na lista
+    * Clicar no professor procurado
+    * Atualizar o professor com os novos dados do professor
+    * Clicar em "Atualizar Dados"
+4. Verificar se foi retornado um erro solicitando dados válidos.
+
+##### 2.5.3.4. Cenário 04
+
+1. Assegurar que o professor esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3.a Executar o teste com dados obrigatórios do professor incompletos e N° de registro informado:
+    * Verificar se o campo de N° de registro está vazio
+    * Inserir o N° de registro
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está correto
+    * Atualizar o professor com os novos dados do professor
+    * Clicar em "Atualizar Dados"
+3.b Executar o teste com dados obrigatórios do professor incompletos e N° de registro não informado:
+    * Verificar se o campo de N° de registro está vazio
+    * Informar os dados conhecidos do aluno
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está na lista
+    * Clicar no professor procurado
+    * Atualizar o professor com os novos dados do professor
+    * Clicar em "Atualizar Dados"
+4. Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios.
 
 <br>
 
@@ -625,6 +696,77 @@
   </tr>
 </tbody>
 </table>
+
+#### 2.8.3. Roteiro de Teste
+
+##### 2.8.3.1. Cenário 01
+
+1. Assegurar que o professor esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados do professor válidos e N° de registro informado:
+    * Verificar se o campo de N° de registro está vazio
+    * Inserir o N° de registro
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está correto
+    * Atualizar o professor com os novos dados do professor
+    * Clicar em "Atualizar Dados"
+4. Verificar se foi confirmado a atualização dos dados do Professor.
+
+##### 2.8.3.2. Cenário 02
+
+1. Assegurar que o professor esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados do professor válidos e N° de registro não informado:
+    * Verificar se o campo de N° de registro está vazio
+    * Informar os dados conhecidos do professor
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está na lista
+    * Clicar no professor procurado
+    * Atualizar o professor com os novos dados do professor
+    * Clicar em "Atualizar Dados"
+4. Verificar se foi confirmado a atualização dos dados do Professor.
+
+##### 2.8.3.3. Cenário 03
+
+1. Assegurar que o professor esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3.a Executar o teste com dados do professor inválidos e N° de registro informado:
+    * Verificar se o campo de N° de registro está vazio
+    * Inserir o N° de registro
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está correto
+    * Atualizar o professor com os novos dados do professor
+    * Clicar em "Atualizar Dados"
+3.b Executar o teste com dados do professor inválidos e N° de registro não informado:
+    * Verificar se o campo de N° de registro está vazio
+    * Informar os dados conhecidos do professor
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está na lista
+    * Clicar no professor procurado
+    * Atualizar o professor com os novos dados do professor
+    * Clicar em "Atualizar Dados"
+4. Verificar se foi retornado um erro solicitando dados válidos.
+
+##### 2.8.3.4. Cenário 04
+
+1. Assegurar que o professor esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3.a Executar o teste com dados obrigatórios do professor incompletos e N° de registro informado:
+    * Verificar se o campo de N° de registro está vazio
+    * Inserir o N° de registro
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está correto
+    * Atualizar o professor com os novos dados do professor
+    * Clicar em "Atualizar Dados"
+3.b Executar o teste com dados obrigatórios do professor incompletos e N° de registro não informado:
+    * Verificar se o campo de N° de registro está vazio
+    * Informar os dados conhecidos do aluno
+    * Clicar no botão de "Buscar"
+    * Verificar se o professor procurado está na lista
+    * Clicar no professor procurado
+    * Atualizar o professor com os novos dados do professor
+    * Clicar em "Atualizar Dados"
+4. Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios.
 
 <br>
 
