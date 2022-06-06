@@ -94,7 +94,7 @@
     * Verificar se os campos estão vazios
     * Inserir os dados
     * Clicar no botão de "Confirmar cadastro"
-4. Verificar se foi retornado um erro solicitando preenchimento de todos os dados.
+4. Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios .
 
 <br>
 
