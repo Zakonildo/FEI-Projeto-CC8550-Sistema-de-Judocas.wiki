@@ -64,6 +64,38 @@
 </tbody>
 </table>
 
+#### 2.1.3. Roteiro de Teste
+
+##### 2.1.3.1. Cenário 01
+
+1. Assegurar que o aluno não esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados do aluno válidos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Confirmar cadastro"
+4. Verificar se foi confirmado a filiação do Aluno e se foi fornecido o número de filiado.
+
+##### 2.1.3.2. Cenário 02
+
+1. Assegurar que o aluno não esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados do aluno inválidos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Confirmar cadastro"
+4. Verificar se foi retornado um erro solicitando dados válidos.
+
+##### 2.1.3.3. Cenário 03
+
+1. Assegurar que o aluno não esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados obrigatórios do aluno incompletos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Confirmar cadastro"
+4. Verificar se foi retornado um erro solicitando preenchimento de todos os dados.
+
 <br>
 
 ---
@@ -421,6 +453,38 @@
   </tr>
 </tbody>
 </table>
+
+#### 2.7.3. Roteiro de Teste
+
+##### 2.7.3.1. Cenário 01
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados da entidade válidos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Confirmar cadastro"
+4. Verificar se foi confirmado o cadastro da Entidade.
+
+##### 2.7.3.2. Cenário 02
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados da entidade inválidos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Confirmar cadastro"
+4. Verificar se foi retornado um erro solicitando dados válidos.
+
+##### 2.7.3.3. Cenário 03
+
+1. Assegurar que a entidade não esteja cadastrada.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados obrigatórios da entidade incompletos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Confirmar cadastro"
+4. Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios .
 
 <br>
 
