@@ -94,7 +94,7 @@
     * Verificar se os campos estão vazios
     * Inserir os dados
     * Clicar no botão de "Confirmar cadastro"
-4. Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios .
+4. Verificar se foi retornado um erro solicitando preenchimento de todos os dados obrigatórios.
 
 <br>
 
@@ -320,6 +320,28 @@
 </tbody>
 </table>
 
+#### 2.3.3. Roteiro de Teste
+
+##### 2.3.3.1. Cenário 01
+
+1. Assegurar que o aluno esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados do aluno válidos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Buscar"
+4. Verificar se foi retornado a lista dos possíveis alunos.
+
+##### 2.3.3.2. Cenário 02
+
+1. Assegurar que o aluno não esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados do aluno não cadastrado:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Buscar"
+4. Verificar se foi retornado uma mensagem de aluno não encontrado.
+
 <br>
 
 ---
@@ -541,6 +563,28 @@
   </tr>
 </tbody>
 </table>
+
+#### 2.6.3. Roteiro de Teste
+
+##### 2.6.3.1. Cenário 01
+
+1. Assegurar que o professor esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados do professor válidos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Buscar"
+4. Verificar se foi retornado a lista dos possíveis professores.
+
+##### 2.6.3.2. Cenário 02
+
+1. Assegurar que o professor não esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados do professor não cadastrado:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Buscar"
+4. Verificar se foi retornado uma mensagem de professor não encontrado.
 
 <br>
 
@@ -849,3 +893,25 @@
   </tr>
 </tbody>
 </table>
+
+#### 2.9.3. Roteiro de Teste
+
+##### 2.9.3.1. Cenário 01
+
+1. Assegurar que a entidade esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados da entidade válidos:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Buscar"
+4. Verificar se foi retornado a lista das possíveis entidades.
+
+##### 2.9.3.2. Cenário 02
+
+1. Assegurar que a entidade não esteja cadastrado.
+2. Utilizando o _driver_ de teste, especificar a pasta em que será executado o caso de teste.
+3. Executar o teste com dados da entidades não cadastrado:
+    * Verificar se os campos estão vazios
+    * Inserir os dados
+    * Clicar no botão de "Buscar"
+4. Verificar se foi retornado uma mensagem de entidade não encontrada.
