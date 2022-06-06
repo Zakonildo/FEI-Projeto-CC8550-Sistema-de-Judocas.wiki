@@ -107,6 +107,44 @@
 
 #### 2.2.2. Tabela de Decisão
 
+<table>
+<thead>
+  <tr>
+    <th colspan="5">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+    <td>04</td>
+  </tr>
+  <tr>
+    <td>N° de Registro do Aluno</td>
+    <td>Informado</td>
+    <td>Não-informado</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+  </tr>
+  <tr>
+    <td>Dados do Aluno</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Atualizado</td>
+    <td>O secretário busca pelo aluno em uma lista.<br>Atualizado. <br></td>
+    <td>Erro: dados inválidos<br>Solicita correção.</td>
+    <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+
 <br>
 
 ---
@@ -140,6 +178,31 @@
 
 #### 2.3.2. Tabela de Decisão
 
+<table>
+<thead>
+  <tr>
+    <th colspan="3">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+  </tr>
+  <tr>
+    <td>Dados informados</td>
+    <td>Encontrados</td>
+    <td>Não encontrados</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Recebe uma lista de alunos.</td>
+    <td>Erro: Não foi encontrado nenhum aluno<br>O sistema retorna à tela de busca de alunos.</td>
+  </tr>
+</tbody>
+</table>
+
 <br>
 
 ---
@@ -153,7 +216,9 @@
 #### 2.4.2. Tabela de Decisão
 
 <br>
+
 ---
+
 <br>
 
 ### 2.5. E6 - Atualizar Professor
@@ -193,6 +258,46 @@
 
 #### 2.5.2. Tabela de Decisão
 
+<table>
+<thead>
+  <tr>
+    <th colspan="5">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+    <td>04</td>
+  </tr>
+  <tr>
+    <td>N° de Registro do Professor</td>
+    <td>Informado</td>
+    <td>Não-informado</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+  </tr>
+  <tr>
+    <td>Dados do Professor</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Atualizado</td>
+    <td>O secretário busca pelo professor em uma lista.<br>Atualizado. <br></td>
+    <td>Erro: dados inválidos<br>Solicita correção.</td>
+    <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+
+
+
 <br>
 
 ---
@@ -225,6 +330,31 @@
 </table>
 
 #### 2.6.2. Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="3">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+  </tr>
+  <tr>
+    <td>Dados informados</td>
+    <td>Encontrados</td>
+    <td>Não encontrados</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Recebe uma lista de professores.</td>
+    <td>Erro: Não foi encontrado nenhum aluno<br>O sistema retorna à tela de busca de professor.</td>
+  </tr>
+</tbody>
+</table>
 
 <br>
 
