@@ -394,6 +394,34 @@
 
 #### 2.7.2. Tabela de Decisão
 
+<table>
+<thead>
+  <tr>
+    <th colspan="4">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+  </tr>
+  <tr>
+    <td>Dados da Entidade</td>
+    <td>Válidos</td>
+    <td>Inválidos</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Cadastrado</td>
+    <td>Erro: dados inválidos<br>O sistema solicita correção.</td>
+    <td>Erro: faltando dados<br>O sistema solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+
 <br>
 
 ---
@@ -426,6 +454,44 @@
 </table>
 
 #### 2.8.2. Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="5">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+    <td>04</td>
+  </tr>
+  <tr>
+    <td>N° de Registro da Entidade</td>
+    <td>Informado</td>
+    <td>Não-informado</td>
+    <td>Qualquer</td>
+    <td>Qualquer</td>
+  </tr>
+  <tr>
+    <td>Dados da Entidade</td>
+    <td>Válido</td>
+    <td>Válido</td>
+    <td>Inválido</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Atualizada</td>
+    <td>O secretário busca pela entidade em uma lista.<br>Atualizada. <br></td>
+    <td>Erro: dados inválidos<br>O sistema solicita correção.</td>
+    <td>Erro: faltando dados<br>O sistema solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
 
 <br>
 
@@ -469,3 +535,28 @@
 </table>
 
 #### 2.9.2. Tabela de Decisão
+
+<table>
+<thead>
+  <tr>
+    <th colspan="3">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+  </tr>
+  <tr>
+    <td>Dados informados</td>
+    <td>Encontrados</td>
+    <td>Não encontrados</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Recebe uma lista de entidades.</td>
+    <td>Erro: Não foi encontrada nenhuma entidade<br>O sistema retorna à tela de busca de entidades.</td>
+  </tr>
+</tbody>
+</table>
