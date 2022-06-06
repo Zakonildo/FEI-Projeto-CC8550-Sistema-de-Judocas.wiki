@@ -36,6 +36,34 @@
 
 #### 2.1.2. Tabela de Decisão
 
+<table>
+<thead>
+  <tr>
+    <th colspan="4">Tabela de Decisão</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td><b>Cenário</b></td>
+    <td>01</td>
+    <td>02</td>
+    <td>03</td>
+  </tr>
+  <tr>
+    <td>Dados do Aluno</td>
+    <td>Válidos</td>
+    <td>Inválidos</td>
+    <td>Faltando</td>
+  </tr>
+  <tr>
+    <td><b>Pós-condição</b></td>
+    <td>Cadastrado</td>
+    <td>Erro: dados inválidos<br>Solicita correção.</td>
+    <td>Erro: faltando dados<br>Solicita preenchimento dos campos obrigatórios.</td>
+  </tr>
+</tbody>
+</table>
+
 <br>
 
 ---
